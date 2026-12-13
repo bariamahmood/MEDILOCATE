@@ -1,0 +1,139 @@
+.pharmacy-login-page {
+  min-height: 75vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 65px 20px;
+  background: var(--background);
+}
+
+.pharmacy-login-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 40px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: 0 10px 35px rgba(18, 59, 93, 0.07);
+  text-align: center;
+}
+
+.login-icon {
+  width: 62px;
+  height: 62px;
+  margin: 0 auto 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16px;
+  background: #e4f1f3;
+  color: var(--teal);
+}
+
+.pharmacy-login-card h1 {
+  color: var(--primary);
+  font-size: 30px;
+  margin: 0 0 12px;
+}
+
+.login-description {
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+.pharmacy-login-card form {
+  text-align: left;
+}
+
+.pharmacy-login-card label {
+  display: block;
+  color: var(--text-dark);
+  font-size: 14px;
+  font-weight: 600;
+  margin: 20px 0 9px;
+}
+
+.login-input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #ffffff;
+  color: var(--text-muted);
+}
+
+.login-input-wrapper:focus-within {
+  border-color: var(--teal);
+  box-shadow: 0 0 0 3px rgba(22, 125, 141, 0.1);
+}
+
+.login-input-wrapper input {
+  width: 100%;
+  padding: 14px 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--text-dark);
+  font-size: 14px;
+}
+
+.login-input-wrapper input::placeholder {
+  color: #a0aab5;
+}
+
+.login-button {
+  width: 100%;
+  margin-top: 28px;
+  padding: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: none;
+  border-radius: 8px;
+  background: var(--primary);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.login-button:hover {
+  background: var(--teal);
+}
+
+.login-footer {
+  margin-top: 25px;
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+.back-home-button {
+  margin-top: 8px;
+  padding: 8px;
+  border: none;
+  background: transparent;
+  color: var(--teal);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.back-home-button:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 500px) {
+  .pharmacy-login-card {
+    padding: 30px 22px;
+  }
+
+  .pharmacy-login-card h1 {
+    font-size: 26px;
+  }
+}
