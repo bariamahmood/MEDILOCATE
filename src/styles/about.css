@@ -1,0 +1,149 @@
+.about-page {
+  background: #f5f8fa;
+  min-height: 75vh;
+}
+
+.about-hero {
+  background: #eaf1f5;
+  padding: 85px 7%;
+  text-align: center;
+}
+
+.about-hero .section-label {
+  color: #167d8d;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.about-hero h1 {
+  max-width: 750px;
+  margin: 18px auto;
+  color: #123b5d;
+  font-size: 38px;
+  line-height: 1.25;
+}
+
+.about-hero p {
+  max-width: 620px;
+  margin: 0 auto;
+  color: #718096;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.about-introduction {
+  width: min(1050px, 90%);
+  margin: 0 auto;
+  padding: 85px 0;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 65px;
+  align-items: center;
+}
+
+.about-intro-content .section-label {
+  color: #167d8d;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.about-intro-content h2 {
+  max-width: 500px;
+  color: #123b5d;
+  font-size: 27px;
+  line-height: 1.4;
+  margin: 15px 0;
+}
+
+.about-intro-content p {
+  color: #718096;
+  font-size: 13px;
+  line-height: 1.9;
+  margin-bottom: 15px;
+}
+
+.about-highlight-card {
+  background: #ffffff;
+  border: 1px solid #e5eaf0;
+  border-radius: 12px;
+  padding: 35px;
+}
+
+.about-highlight-card > svg {
+  color: #167d8d;
+  margin-bottom: 20px;
+}
+
+.about-highlight-card h3 {
+  color: #123b5d;
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.about-highlight-card p {
+  color: #718096;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.about-how {
+  background: #ffffff;
+  padding: 75px 7%;
+  text-align: center;
+}
+
+.about-how .section-heading h2 {
+  color: #123b5d;
+  font-size: 27px;
+  margin: 12px 0;
+}
+
+.about-features {
+  width: min(1050px, 100%);
+  margin: 40px auto 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.about-feature-card {
+  background: #f5f8fa;
+  border: 1px solid #e5eaf0;
+  border-radius: 12px;
+  padding: 30px 22px;
+  text-align: left;
+}
+
+.about-feature-card > svg {
+  color: #167d8d;
+  margin-bottom: 18px;
+}
+
+.about-feature-card h3 {
+  color: #123b5d;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.about-feature-card p {
+  color: #718096;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+@media (max-width: 750px) {
+  .about-hero h1 {
+    font-size: 29px;
+  }
+
+  .about-introduction {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .about-features {
+    grid-template-columns: 1fr;
+  }
+}
