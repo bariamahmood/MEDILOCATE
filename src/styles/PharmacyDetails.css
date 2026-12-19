@@ -1,0 +1,247 @@
+.pharmacy-details-page {
+  min-height: 75vh;
+  background: #f5f8fa;
+  padding-bottom: 70px;
+}
+
+.pharmacy-details-header {
+  background: #eaf1f5;
+  padding: 40px 7% 45px;
+}
+
+.pharmacy-details-header .back-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  border: none;
+  color: #167d8d;
+  font-size: 13px;
+  cursor: pointer;
+  margin-bottom: 30px;
+}
+
+.pharmacy-details-header .section-label {
+  color: #167d8d;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.pharmacy-details-header h1 {
+  color: #123b5d;
+  font-size: 32px;
+  margin: 10px 0;
+}
+
+.pharmacy-details-header > p {
+  color: #718096;
+  font-size: 14px;
+}
+
+.pharmacy-details-content {
+  width: min(1050px, 90%);
+  margin: 40px auto;
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 25px;
+  align-items: start;
+}
+
+.pharmacy-information-card,
+.pharmacy-medicines-card {
+  background: #ffffff;
+  border: 1px solid #e5eaf0;
+  border-radius: 12px;
+  padding: 28px;
+}
+
+.pharmacy-information-top {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #e5eaf0;
+}
+
+.pharmacy-detail-icon {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e7f2f2;
+  color: #167d8d;
+  border-radius: 10px;
+}
+
+.pharmacy-information-top h2 {
+  color: #123b5d;
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.pharmacy-id {
+  color: #718096;
+  font-size: 12px;
+}
+
+.pharmacy-information-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  padding-top: 25px;
+}
+
+.pharmacy-information-list > div {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: #167d8d;
+}
+
+.pharmacy-information-list p {
+  color: #647789;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.pharmacy-medicines-heading {
+  padding-bottom: 22px;
+  border-bottom: 1px solid #e5eaf0;
+}
+
+.pharmacy-medicines-heading h2 {
+  color: #123b5d;
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.pharmacy-medicines-heading p {
+  color: #718096;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.pharmacy-empty-state {
+  text-align: center;
+  padding: 55px 15px;
+  color: #167d8d;
+}
+
+.pharmacy-empty-state h3 {
+  color: #123b5d;
+  font-size: 15px;
+  margin: 15px 0 8px;
+}
+
+.pharmacy-empty-state p {
+  max-width: 300px;
+  margin: 0 auto;
+  color: #718096;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+@media (max-width: 750px) {
+  .pharmacy-details-content {
+    grid-template-columns: 1fr;
+  }
+
+  .pharmacy-details-header h1 {
+    font-size: 26px;
+  }
+}
+
+.medicine-detail-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 20px 0;
+  border-bottom: 1px solid #e5eaf0;
+}
+
+.medicine-detail-icon {
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e7f2f2;
+  color: #167d8d;
+  border-radius: 9px;
+  flex-shrink: 0;
+}
+
+.medicine-detail-info {
+  flex: 1;
+}
+
+.medicine-detail-info h3 {
+  color: #123b5d;
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.medicine-detail-info span,
+.medicine-detail-price span {
+  color: #718096;
+  font-size: 11px;
+}
+
+.medicine-detail-price {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  text-align: right;
+}
+
+.medicine-detail-price strong {
+  color: #123b5d;
+  font-size: 15px;
+}
+
+.medicine-detail-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 13px;
+  border-radius: 7px;
+  margin-top: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.medicine-detail-status.available {
+  background: #eaf5ef;
+  color: #23845b;
+}
+
+.medicine-detail-status.low-stock {
+  background: #fff5e5;
+  color: #b7791f;
+}
+
+.medicine-detail-status.out-of-stock {
+  background: #fce4e4;
+  color: #c62828;
+}
+
+.medicine-detail-note {
+  color: #718096;
+  font-size: 11px;
+  line-height: 1.7;
+  margin-top: 18px;
+}
+
+@media (max-width: 500px) {
+  .medicine-detail-card {
+    flex-wrap: wrap;
+  }
+
+  .medicine-detail-price {
+    width: 100%;
+    text-align: left;
+    padding-left: 59px;
+  }
+}

@@ -1,0 +1,135 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+:root {
+  font-family: "Inter", sans-serif;
+
+  /* Main colours */
+  --primary: #123b5d;
+  --primary-dark: #0d2e49;
+  --teal: #167d8d;
+  --mint: #b9ded7;
+
+  /* Backgrounds and text */
+  --background: #f5f8fa;
+  --surface: #ffffff;
+  --text-dark: #203244;
+  --text-muted: #718096;
+  --border: #e5eaf0;
+
+  /* Medicine availability */
+  --success: #23845b;
+  --warning: #d99a32;
+  --danger: #d9534f;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--background);
+  color: var(--text-dark);
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: min(1150px, 90%);
+  margin: 0 auto;
+}
+
+main {
+  min-height: 70vh;
+}
+
+.footer {
+  background: #eaf1f5;
+  color: #203244;
+  padding: 55px 7% 20px;
+}
+
+.footer-container {
+  max-width: 1150px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 50px;
+  padding-bottom: 40px;
+}
+
+.footer-brand h2 {
+  font-size: 25px;
+  color: #123b5d;
+  margin-bottom: 15px;
+}
+
+.footer-brand h2 span {
+  color: #167d8d;
+}
+
+.footer-brand p {
+  max-width: 300px;
+  color: #647789;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.footer-links,
+.footer-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.footer-links h3,
+.footer-contact h3 {
+  color: #123b5d;
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.footer-links a,
+.footer-contact p {
+  color: #647789;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: #167d8d;
+}
+
+.footer-contact p {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.footer-bottom {
+  border-top: 1px solid #d5e0e7;
+  padding-top: 20px;
+  text-align: center;
+}
+
+.footer-bottom p {
+  color: #718096;
+  font-size: 12px;
+}
+
+@media (max-width: 700px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
